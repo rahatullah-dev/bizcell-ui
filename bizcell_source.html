@@ -1,0 +1,1365 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Bizcell - Landing Page Template</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium Bootstrap 5 Landing Page Template" />
+    <meta name="keywords" content="bootstrap 5, premium, marketing, multipurpose" />
+    <meta name="author" content="Shreethemes" />
+    <meta name="website" content="https://shreethemes.in" />
+    <meta name="email" content="support@shreethemes.in" />
+    <meta name="version" content="1.0.0" />
+
+    <!-- FAVICON -->
+    <link rel="shortcut icon" href="images/favicon.ico">
+    <!-- BOOTSTRAP -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <!-- ICON -->
+    <link href="css/materialdesignicons.min.css" rel="stylesheet">
+    <link href="https://unicons.iconscout.com/release/v4.0.0/css/line.css" rel="stylesheet">
+    <!-- SLIDER-->
+    <link rel="stylesheet" href="css/tiny-slider.css" type="text/css">
+    <link rel="stylesheet" href="css/tobii.min.css">
+    <!-- Custom Css -->
+    <link href="css/style.min.css" rel="stylesheet" type="text/css" />
+    <link href="css/colors/default.css" rel="stylesheet" id="color-opt">
+</head>
+
+<body>
+    <!-- <div id="preloader">
+        <div id="status">
+            <div class="spinner">
+                <div class="cube1"></div>
+                <div class="cube2"></div>
+            </div>
+        </div>
+    </div> -->
+
+    <!-- Navbar STart -->
+    <header id="topnav" class="defaultscroll sticky">
+        <div class="container">
+            <!-- Logo container-->
+            <a class="logo" href="index.html">
+                <span class="logo-light-mode">
+                    <img src="images/logo-dark.png" class="l-dark" alt="">
+                    <img src="images/logo-light.png" class="l-light" alt="">
+                </span>
+                <img src="images/logo-light.png" class="logo-dark-mode" alt="">
+            </a>
+            <!-- End Logo container-->
+            <div class="menu-extras">
+                <div class="menu-item">
+                    <!-- Mobile menu toggle-->
+                    <a class="navbar-toggle" id="isToggle" onclick="toggleMenu()">
+                        <div class="lines">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </a>
+                    <!-- End mobile menu toggle-->
+                </div>
+            </div>
+
+            <ul class="buy-button list-inline mb-0">
+                <li class="list-inline-item search-icon mb-0">
+                    <div class="dropdown">
+                        <button type="button" class="btn btn-link text-decoration-none dropdown-toggle mb-0 p-0"
+                            data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            <i class="uil uil-search h5 text-dark nav-light-icon-dark mb-0"></i>
+                            <i class="uil uil-search h5 text-white nav-light-icon-white mb-0"></i>
+                        </button>
+                        <div class="dropdown-menu dd-menu dropdown-menu-end bg-white shadow rounded border-0 mt-4 py-0"
+                            style="width: 300px;">
+                            <form class="p-4">
+                                <input type="text" id="text" name="name" class="form-control border bg-white"
+                                    placeholder="Search...">
+                            </form>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+
+            <div id="navigation">
+                <!-- Navigation Menu-->
+                <ul class="navigation-menu nav-light nav-right">
+                    <li class="has-submenu parent-parent-menu-item">
+                        <a href="javascript:void(0)">Home</a><span class="menu-arrow"></span>
+                        <ul class="submenu">
+                            <li>
+                                <ul>
+                                    <li>
+                                        <a href="index.html" class="sub-menu-item">
+                                            Home
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="index-two.html" class="sub-menu-item">
+                                            Home two
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="index-three.html" class="sub-menu-item">
+                                            Home three
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="index-four.html" class="sub-menu-item">
+                                            Home four
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a href="index-five.html" class="sub-menu-item">
+                                            Home five
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="index-six.html" class="sub-menu-item">
+                                            Home six
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="index-seven.html" class="sub-menu-item">
+                                            Home seven
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="index-onepage.html" class="sub-menu-item">
+                                            Home onepage
+                                        </a>
+                                    </li>
+
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li><a href="page-about.html" class="sub-menu-item">About Us</a></li>
+                    <li class="has-submenu parent-parent-menu-item">
+                        <a href="javascript:void(0)">Pages</a><span class="menu-arrow"></span>
+                        <ul class="submenu">
+                            <li class="has-submenu parent-menu-item"><a href="javascript:void(0)">Services</a><span
+                                    class="submenu-arrow"></span>
+                                <ul class="submenu">
+                                    <li><a href="page-service-one.html" class="sub-menu-item">Services One</a></li>
+                                    <li><a href="page-service-two.html" class="sub-menu-item">Service Two</a></li>
+                                    <li><a href="page-service-three.html" class="sub-menu-item">Service Three</a></li>
+                                    <li><a href="page-service-detail.html" class="sub-menu-item">Service Detail </a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="has-submenu parent-menu-item"><a href="javascript:void(0)">Team</a><span
+                                    class="submenu-arrow"></span>
+                                <ul class="submenu">
+                                    <li><a href="page-team.html" class="sub-menu-item">Team One</a></li>
+                                    <li><a href="page-team-two.html" class="sub-menu-item">Team Two</a></li>
+                                    <li><a href="page-team-three.html" class="sub-menu-item">Team Three</a></li>
+                                    <li><a href="page-team-detail.html" class="sub-menu-item">Team Detail </a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li><a href="page-features.html" class="sub-menu-item">Features</a></li>
+                            <li><a href="page-faq.html" class="sub-menu-item">FAQs</a></li>
+                            <li><a href="page-pricing.html" class="sub-menu-item">Pricing</a></li>
+                            <li><a href="page-request.html" class="sub-menu-item">Request</a></li>
+                            
+
+                            <li class="has-submenu parent-menu-item"><a href="javascript:void(0)">User Pages</a><span
+                                    class="submenu-arrow"></span>
+                                <ul class="submenu">
+                                    <li><a href="page-login.html" class="sub-menu-item"> Login Page</a></li>
+                                    <li><a href="page-signup.html" class="sub-menu-item"> Signup Page</a></li>
+                                    <li><a href="page-forgotpassword.html" class="sub-menu-item"> Forgot Password</a>
+                                    </li>
+                                    <li><a href="page-thankyou.html" class="sub-menu-item">Thank You</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li><a href="page-comingsoon.html" class="sub-menu-item">Coming Soon</a></li>
+                            <li><a href="page-404.html" class="sub-menu-item">404 Error</a></li>
+                            <li><a href="page-components.html" class="sub-menu-item">Components</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="has-submenu parent-parent-menu-item">
+                        <a href="javascript:void(0)">Portfolio</a><span class="menu-arrow"></span>
+                        <ul class="submenu megamenu">
+                            <li>
+                                <ul>
+                                    <li class="megamenu-head">Grid Portfolio</li>
+                                    <li><a href="portfolio-grid-two.html" class="sub-menu-item">Two Column</a></li>
+                                    <li><a href="portfolio-grid-three.html" class="sub-menu-item">Three Column</a></li>
+                                    <li><a href="portfolio-grid-four.html" class="sub-menu-item">Four Column</a></li>
+                                    <li><a href="portfolio-grid-five.html" class="sub-menu-item">Five Column</a></li>
+                                    <li><a href="portfolio-grid-six.html" class="sub-menu-item">Six Column</a></li>
+                                </ul>
+                            </li>
+                            <li>
+                                <ul>
+                                    <li class="megamenu-head">Modern Portfolio</li>
+                                    <li><a href="portfolio-modern-two.html" class="sub-menu-item">Two Column</a></li>
+                                    <li><a href="portfolio-modern-three.html" class="sub-menu-item">Three Column</a>
+                                    </li>
+                                    <li><a href="portfolio-modern-four.html" class="sub-menu-item">Four Column</a></li>
+                                    <li><a href="portfolio-modern-five.html" class="sub-menu-item">Five Column</a></li>
+                                    <li><a href="portfolio-modern-six.html" class="sub-menu-item">Six Column</a></li>
+                                </ul>
+                            </li>
+                            <li>
+                                <ul>
+                                    <li class="megamenu-head">Masonry Portfolio</li>
+                                    <li><a href="portfolio-masonry-two.html" class="sub-menu-item">Two Column</a></li>
+                                    <li><a href="portfolio-masonry-three.html" class="sub-menu-item">Three Column</a>
+                                    </li>
+                                    <li><a href="portfolio-masonry-four.html" class="sub-menu-item">Four Column</a></li>
+                                    <li><a href="portfolio-masonry-five.html" class="sub-menu-item">Five Column</a></li>
+                                    <li><a href="portfolio-masonry-six.html" class="sub-menu-item">Six Column</a></li>
+                                </ul>
+                            </li>
+
+                            <li>
+                                <ul>
+                                    <li class="megamenu-head">Standard Portfolio</li>
+                                    <li><a href="portfolio-st-two.html" class="sub-menu-item">Two Column</a></li>
+                                    <li><a href="portfolio-st-three.html" class="sub-menu-item">Three Column</a></li>
+                                    <li><a href="portfolio-st-four.html" class="sub-menu-item">Four Column</a></li>
+                                    <li><a href="portfolio-st-five.html" class="sub-menu-item">Five Column</a></li>
+                                    <li><a href="portfolio-st-six.html" class="sub-menu-item">Six Column</a></li>
+                                </ul>
+                            </li>
+                            <li>
+                                <ul>
+                                    <li class="megamenu-head">Portfolio Deatils</li>
+                                    <li><a href="portfolio-one.html" class="sub-menu-item"> Portfolio One</a></li>
+                                    <li><a href="portfolio-two.html" class="sub-menu-item"> Portfolio Two</a></li>
+                                    <li><a href="portfolio-three.html" class="sub-menu-item"> Portfolio Three</a></li>
+                                    <li><a href="portfolio-four.html" class="sub-menu-item"> Portfolio Four</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="has-submenu parent-parent-menu-item">
+                        <a href="javascript:void(0)">Blogs</a><span class="menu-arrow"></span>
+                        <ul class="submenu">
+                            <li><a href="blog-two-column.html" class="sub-menu-item">Blog 2 column</a></li>
+                            <li><a href="blog-three-column.html" class="sub-menu-item">Blog 3 column</a></li>
+                            <li><a href="blog-leftsidebar.html" class="sub-menu-item">Left Sidebar</a></li>
+                            <li><a href="blog-rightsidebar.html" class="sub-menu-item">Right Sidebar</a></li>
+                            <li><a href="blog-fullwidth.html" class="sub-menu-item">Full width</a></li>
+                            <li><a href="blog-detail.html" class="sub-menu-item"> Blog detail</a></li>
+                            <li><a href="blog-author.html" class="sub-menu-item">Author</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="has-submenu parent-menu-item"><a href="javascript:void(0)">Contact</a><span
+                            class="submenu-arrow"></span>
+                        <ul class="submenu">
+                            <li><a href="page-contact-one.html" class="sub-menu-item">Contact One</a></li>
+                            <li><a href="page-contact-two.html" class="sub-menu-item">Contact Two</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <!--end navigation menu-->
+            </div>
+            <!--end navigation-->
+        </div>
+        <!--end container-->
+    </header>
+    <!--end header-->
+    <!-- Navbar End -->
+
+    <!-- Hero Start -->
+    <section class="bg-home zoom-image d-flex align-items-center position-relative" id="home">
+        <div class="bg-overlay image-wrap" id="hero-images"></div>
+        <div class="bg-overlay bg-gradient"></div>
+        <div class="container">
+            <div class="row justify-content-center mt-5">
+                <div class="col-lg-6 col-12">
+                    <div class="title-heading text-center">
+                        <h1 class="heading text-white mb-4">We Are Helping To Grow Your
+                            Business !
+                        </h1>
+                        <p class="text-white-50 mx-auto para-desc">Are you looking for professional advice & proper
+                            service for your project ? Digital, business & technology consulting
+                            for business resilience.</p>
+                        <a href="#" class="btn btn-primary pt-2 mt-4">Contact Us </a>
+                    </div>
+                </div>
+                <!-- end col -->
+            </div>
+            <!-- end row -->
+        </div>
+        <!-- end container -->
+    </section>
+    <!--end section-->
+    <div class="position-relative">
+        <div class="home-shape-arrow">
+            <a href="#about"><i class="mdi mdi-arrow-down arrow-icon text-dark h5 shadow"></i></a>
+        </div>
+
+        <div class="shape overflow-hidden text-white">
+            <svg viewBox="0 0 2880 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 48H1437.5H2880V0H2160C1442.5 52 720 0 720 0H0V48Z" fill="currentColor"></path>
+            </svg>
+        </div>
+    </div>
+    <!-- Hero End -->
+
+    <!-- Feature Start -->
+    <section class="section features bg-white" id="features">
+        <div class="container">
+            <div class="row no-gutters">
+                <div class="col-lg-4 col-md-6 col-12">
+                    <div class="d-flex features feature-primary core-feature rounded shadow p-4">
+                        <div class="icons text-center mx-auto">
+                            <i class="mdi mdi-globe-model d-block mb-0"></i>
+                        </div>
+                        <div class="flex-1 ms-4">
+                            <h5 class="feature-head mb-1">Globally Partners</h5>
+                            <p class="text-muted mb-0">It is a long established fact that a reader will be distracted by
+                                the
+                                content of at its readable.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- end col -->
+                <div class="col-lg-4 col-md-6 col-12 mt-4 mt-md-0 pt-2 pt-md-0">
+                    <div class="d-flex features feature-primary core-feature rounded shadow p-4">
+                        <div class="icons text-center mx-auto">
+                            <i class="mdi mdi-shield-outline d-block mb-0"></i>
+                        </div>
+                        <div class="flex-1 ms-4">
+                            <h5 class="feature-head mb-1">Trusted Partners</h5>
+                            <p class="text-muted mb-0">It is a long established fact that a reader will be distracted by
+                                the
+                                content of at its readable.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- end col -->
+                <div class="col-lg-4 col-md-6 col-12 mt-4 mt-lg-0 pt-2 pt-lg-0">
+                    <div class="d-flex features feature-primary core-feature rounded shadow p-4">
+                        <div class="icons text-center mx-auto">
+                            <i class="mdi mdi-wallet-outline d-block mb-0"></i>
+                        </div>
+                        <div class="flex-1 ms-4">
+                            <h5 class="feature-head mb-1">Financial Analysis</h5>
+                            <p class="text-muted mb-0">It is a long established fact that a reader will be distracted by
+                                the
+                                content of at its readable.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- end col -->
+            </div>
+            <!--end row-->
+        </div>
+        <!--end container-->
+    </section>
+    <!--end section-->
+    <!-- Feature End -->
+
+    <!-- start ABOUT -->
+    <section class="section bg-light" id="about">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <div class="about-image position-relative">
+                        <img src="images/about/1.jpg" class="img-fluid rounded shadow" alt="">
+
+                        <div class="about-image-position">
+                            <img src="images/about/2.jpg" class="img-fluid rounded shadow-lg" alt="">
+                            <div class="position-absolute top-50 start-50 translate-middle">
+                                <div class="play-icon">
+                                    <div class="position-absolute top-50 start-50 translate-middle">
+                                        <a href="#!" data-type="youtube" data-id="yba7hPeTSjk"
+                                            class="play-btn lightbox border-0">
+                                            <i class="mdi mdi-play text-primary rounded-circle shadow text-center"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--end col-->
+
+                <div class="col-md-6 mt-4 pt-2 mt-sm-0 pt-sm-0">
+                    <div class="section-title ms-lg-5">
+                        <span class="badge bg-soft-primary text-uppercase text-primary py-2 px-3 rounded-pill mb-2">get to know us</span>
+                        <h3 class="title text-capitalize mb-4">About Us</h3>
+                        <p class="text-muted">We are so excited and proud of our business. It's really easy to create a
+                            landing page for your awesome business.</p>
+                        <p class="text-muted">Phasellus ut condimentum diam, eget tempus lorem. Morbi bibendum est quis
+                            arcu posuere condimentum. Nullam justo eros, pellentesque a metus non, mattis volutpat
+                            libero. Praesent ornare felis ante, sit amet porta felis pellentesque fermentum.</p>
+                        <div class="mt-3 pt-2">
+                            <a href="page-about.html" class="btn btn-primary">Read more</a>
+                        </div>
+                    </div>
+                </div>
+                <!--end col-->
+            </div>
+            <!--end row-->
+        </div>
+        <!--end container-->
+    </section>
+    <!-- end about -->
+    <!-- end section -->
+
+    <!-- CTA Start -->
+    <section class="section bg-cta" data-jarallax='{"speed": 0.5}'
+        style="background: url(images/bg/cta01.jpg) fixed center no-repeat;" id="cta">
+        <div class="bg-overlay bg-black" style="opacity: 0.6;"></div>
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10 col-md-9 col-12 text-center">
+                    <div class="section-title">
+                        <h4 class="text-capitalize text-white fw-bold title mb-4">Let's get Started !</h4>
+                        <p class="para-desc mx-auto text-white-50 mb-0">Paying attention to what our customers want and
+                            what they say is the
+                            most important value in Stylemix.</p>
+                        <div class="mt-3 pt-2">
+                            <a href="#" class="btn btn-light">Buy Now</a>
+                        </div>
+                    </div>
+                </div>
+                <!--end col-->
+            </div>
+            <!--end row-->
+        </div>
+        <!--end container-->
+    </section>
+    <!--end section-->
+    <!-- CTA End -->
+
+    <!-- Services START -->
+    <section class="section" id="services">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12">
+                    <div class="section-title text-center mb-4 pb-2">
+                        <span class="badge bg-soft-primary text-uppercase text-primary py-2 px-3 rounded-pill mb-2">why us</span>
+                        <h3 class="title text-capitalize mb-4">Why Choose Us ?</h3>
+                        <p class="para-desc mx-auto text-muted mb-0">We are so excited and proud of our business. It's
+                            really easy to create a landing page for your awesome business.</p>
+                    </div>
+                </div>
+                <!--end col-->
+            </div>
+            <!--end row-->
+
+            <div class="row">
+                <div class="col-lg-4 col-md-6 col-12 mt-4 pt-2">
+                    <div class="services text-center p-4">
+                        <div class="icon text-primary">
+                            <i
+                                class="mdi mdi-search-web h3 text-center justify-content-center align-items-center d-flex mx-auto rounded-circle text-center justify-content-center align-items-center d-flex mx-auto rounded-circle"></i>
+                        </div>
+                        <div class="content mt-3">
+                            <h5 class="text-dark mt-2">Web Development</h5>
+                            <p class="text-muted mt-2"> Various versions have evolved over the years, sometimes by on
+                                purpose
+                                injected and the like. </p>
+                            <div class="read-more fs-6"><a href="#" class="text-dark"> Read More</a></div>
+                        </div>
+                    </div>
+                </div>
+                <!--end col-->
+                <div class="col-lg-4 col-md-6 col-12 mt-4 pt-2">
+                    <div class="services text-center p-4">
+                        <div class="icon text-primary">
+                            <i
+                                class="mdi mdi-monitor h4 text-center justify-content-center align-items-center d-flex mx-auto rounded-circle text-center justify-content-center align-items-center d-flex mx-auto rounded-circle"></i>
+                        </div>
+                        <div class="content mt-3">
+                            <h5 class="text-dark mt-2">Unique Experience</h5>
+                            <p class="text-muted mt-2"> Various versions have evolved over the years, sometimes by on
+                                purpose
+                                injected and the like. </p>
+                            <div class="read-more fs-6"><a href="#" class="text-dark"> Read More</a></div>
+                        </div>
+                    </div>
+                </div>
+                <!--end col-->
+                <div class="col-lg-4 col-md-6 col-12 mt-4 pt-2">
+                    <div class="services text-center p-4">
+                        <div class="icon text-primary">
+                            <i
+                                class="mdi mdi-cellphone h4 text-center justify-content-center align-items-center d-flex mx-auto rounded-circle"></i>
+                        </div>
+                        <div class="content mt-3">
+                            <h5 class="text-dark mt-2">Responsive Layouts</h5>
+                            <p class="text-muted mt-2"> Various versions have evolved over the years, sometimes by on
+                                purpose
+                                injected and the like. </p>
+                            <div class="read-more fs-6"><a href="#" class="text-dark"> Read More</a></div>
+                        </div>
+                    </div>
+                </div>
+                <!--end col-->
+                <div class="col-lg-4 col-md-6 col-12 mt-4 pt-2">
+                    <div class="services text-center p-4">
+                        <div class="icon text-primary">
+                            <i
+                                class="mdi mdi-lead-pencil h4 h4 text-center justify-content-center align-items-center d-flex mx-auto rounded-circle"></i>
+                        </div>
+                        <div class="content mt-3">
+                            <h5 class="text-dark mt-2">Creative Design</h5>
+                            <p class="text-muted mt-2"> Various versions have evolved over the years, sometimes by on
+                                purpose
+                                injected and the like. </p>
+                            <div class="read-more fs-6"><a href="#" class="text-dark"> Read More</a></div>
+                        </div>
+                    </div>
+                </div>
+                <!--end col-->
+                <div class="col-lg-4 col-md-6 col-12 mt-4 pt-2">
+                    <div class="services text-center p-4">
+                        <div class="icon text-primary">
+                            <i
+                                class="mdi mdi-eye h4 text-center justify-content-center align-items-center d-flex mx-auto rounded-circle"></i>
+                        </div>
+                        <div class="content mt-3">
+                            <h5 class="text-dark mt-2">Retina Ready Graphics</h5>
+                            <p class="text-muted mt-2"> Various versions have evolved over the years, sometimes by on
+                                purpose
+                                injected and the like. </p>
+                            <div class="read-more fs-6"><a href="#" class="text-dark"> Read More</a></div>
+                        </div>
+                    </div>
+                </div>
+                <!--end col-->
+                <div class="col-lg-4 col-md-6 col-12 mt-4 pt-2">
+                    <div class="services text-center p-4">
+                        <div class="icon text-primary">
+                            <i
+                                class="mdi mdi-text-shadow h3 text-center justify-content-center align-items-center d-flex mx-auto rounded-circle rounded-circle"></i>
+                        </div>
+                        <div class="content mt-3">
+                            <h5 class="text-dark mt-2">Customizable Fonts</h5>
+                            <p class="text-muted mt-2"> Various versions have evolved over the years, sometimes by on
+                                purpose
+                                injected and the like. </p>
+                            <div class="read-more mt-2 fs-6"><a href="#" class="text-dark"> Read More</a></div>
+                        </div>
+                    </div>
+                </div>
+                <!--end col-->
+
+            </div>
+            <!--end row-->
+        </div>
+        <!--end container-->
+    </section>
+    <!--end section-->
+    <!-- Services END -->
+
+    <!-- Testimonial Start -->
+    <section class="section testi-review bg-testi" data-jarallax='{"speed": 0.5}'
+        style="background: url('images/bg/bg-testi.jpg') fixed center center" id="testimony">
+        <div class="bg-overlay bg-black" style="opacity: 0.6;"></div>
+        <div class="page-triangle"></div>
+        <div class="container">
+            <div class="row justify-content-center">
+
+                <div class="col-lg-4 col-md-8 col-12">
+                    <div class="tiny-single-item">
+                        <div class="tiny-slide">
+                            <div class="card border-0 bg-white mx-auto text-center rounded border-0">
+                                <div class="p-4 rounded pt-0">
+                                    <i class="mdi mdi-format-quote-open fs-1 text-primary"></i>
+                                    <p class="review font-italic text-muted mb-0">" It seems that only fragments of the
+                                        original text remain in the Lorem Ipsum texts used today. One may speculate that
+                                        over the course of time certain. "</p>
+                                    <div class="image mt-3 pt-2 mx-auto">
+                                        <img src="images/testi/01.jpg" class="img-fluid mx-auto d-block rounded-circle"
+                                            alt="">
+                                        <h6 class="text-uppercase mt-3 mb-1">Benny Berds</h6>
+                                        <h6 class="text-muted fw-normal">Businessman</h6>
+                                    </div>
+                                    <ul class="list-unstyled mb-0 mt-2">
+                                        <li class="list-inline-item"><i class="mdi mdi-star text-warning fs-6"></i></li>
+                                        <li class="list-inline-item"><i class="mdi mdi-star text-warning fs-6"></i></li>
+                                        <li class="list-inline-item"><i class="mdi mdi-star text-warning fs-6"></i></li>
+                                        <li class="list-inline-item"><i class="mdi mdi-star text-warning fs-6"></i></li>
+                                        <li class="list-inline-item"><i class="mdi mdi-star text-warning fs-6"></i></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- end slide -->
+
+                        <div class="tiny-slide">
+                            <div class="card border-0 bg-white mx-auto text-center rounded border-0">
+                                <div class="p-4 rounded pt-0">
+                                    <i class="mdi mdi-format-quote-open fs-1 text-primary"></i>
+                                    <p class="review font-italic text-muted mb-0">" It seems that only fragments of the
+                                        original text remain in the Lorem Ipsum texts used today. One may speculate that
+                                        over the course of time certain. "</p>
+                                    <div class="image mt-3 pt-2 mx-auto">
+                                        <img src="images/testi/02.jpg" class="img-fluid mx-auto d-block rounded-circle"
+                                            alt="">
+                                        <h6 class="text-uppercase mt-3 mb-1">Jane Wran</h6>
+                                        <h6 class="text-muted fw-normal">Director</h6>
+                                    </div>
+                                    <ul class="list-unstyled mb-0 mt-2">
+                                        <li class="list-inline-item"><i class="mdi mdi-star text-warning fs-6"></i></li>
+                                        <li class="list-inline-item"><i class="mdi mdi-star text-warning fs-6"></i></li>
+                                        <li class="list-inline-item"><i class="mdi mdi-star text-warning fs-6"></i></li>
+                                        <li class="list-inline-item"><i class="mdi mdi-star text-warning fs-6"></i></li>
+                                        <li class="list-inline-item"><i class="mdi mdi-star text-warning fs-6"></i></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- end slide -->
+
+                        <div class="tiny-slide">
+                            <div class="card border-0 bg-white mx-auto text-center rounded border-0">
+                                <div class="p-4 rounded pt-0">
+                                    <i class="mdi mdi-format-quote-open fs-1 text-primary"></i>
+                                    <p class="review font-italic text-muted mb-0">" It seems that only fragments of the
+                                        original text remain in the Lorem Ipsum texts used today. One may speculate that
+                                        over the course of time certain. "</p>
+                                    <div class="image mt-3 pt-2 mx-auto">
+                                        <img src="images/testi/03.jpg" class="img-fluid mx-auto d-block rounded-circle"
+                                            alt="">
+                                        <h6 class="text-uppercase mt-3 mb-1">Barb Tomfield</h6>
+                                        <h6 class="text-muted fw-normal">Manager</h6>
+                                    </div>
+                                    <ul class="list-unstyled mb-0 mt-2">
+                                        <li class="list-inline-item"><i class="mdi mdi-star text-warning fs-6"></i></li>
+                                        <li class="list-inline-item"><i class="mdi mdi-star text-warning fs-6"></i></li>
+                                        <li class="list-inline-item"><i class="mdi mdi-star text-warning fs-6"></i></li>
+                                        <li class="list-inline-item"><i class="mdi mdi-star text-warning fs-6"></i></li>
+                                        <li class="list-inline-item"><i class="mdi mdi-star text-warning fs-6"></i></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- end slide -->
+
+                        <div class="tiny-slide">
+                            <div class="card border-0 bg-white mx-auto text-center rounded border-0">
+                                <div class="p-4 rounded pt-0">
+                                    <i class="mdi mdi-format-quote-open fs-1 text-primary"></i>
+                                    <p class="review font-italic text-muted mb-0">" It seems that only fragments of the
+                                        original text remain in the Lorem Ipsum texts used today. One may speculate that
+                                        over the course of time certain. "</p>
+                                    <div class="image mt-3 pt-2 mx-auto">
+                                        <img src="images/testi/04.jpg" class="img-fluid mx-auto d-block rounded-circle"
+                                            alt="">
+                                        <h6 class="text-uppercase mt-3 mb-1">Fred Sink</h6>
+                                        <h6 class="text-muted fw-normal">Businessman</h6>
+                                    </div>
+                                    <ul class="list-unstyled mb-0 mt-2">
+                                        <li class="list-inline-item"><i class="mdi mdi-star text-warning fs-6"></i></li>
+                                        <li class="list-inline-item"><i class="mdi mdi-star text-warning fs-6"></i></li>
+                                        <li class="list-inline-item"><i class="mdi mdi-star text-warning fs-6"></i></li>
+                                        <li class="list-inline-item"><i class="mdi mdi-star text-warning fs-6"></i></li>
+                                        <li class="list-inline-item"><i class="mdi mdi-star text-warning fs-6"></i></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- end slide -->
+                    </div>
+                </div>
+                <!--end col-->
+            </div>
+            <!--end row-->
+        </div>
+        <!--end container-->
+    </section>
+    <!--end section-->
+    <!-- Testimonial End -->
+
+    <!-- Price Start -->
+    <section class="section" id="price">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12">
+                    <div class="section-title text-center mb-4 pb-2">
+                        <span class="badge bg-soft-primary text-uppercase text-primary py-2 px-3 rounded-pill mb-2">get some deal</span>
+                        <h3 class="title text-capitalize mb-4">Pick the best plan</h3>
+
+                        <p class="para-desc mx-auto text-muted mb-0">We are so excited and proud of our business. It's
+                            really easy to create a landing page for your awesome business.</p>
+                    </div>
+                </div>
+                <!--end col-->
+            </div>
+            <!--end row-->
+
+            <div class="row align-items-center">
+                <div class="col-lg-3 col-md-6 col-12 mt-4 pt-2">
+                    <div class="pricing text-center rounded overflow-hidden shadow">
+                        <div class="price-header bg-dark pt-5 pb-5">
+                            <h5 class="price-title text-white">Starter</h5>
+                            <p class="mb-0 text-white-50">Suitable for Starter</p>
+                        </div>
+                        <div class="d-flex justify-content-center bg-light border-bottom py-4">
+                            <span class="h6 mb-0">$</span>
+                            <span class="price h4 mb-0 ms-1">0.00</span>
+                            <span class="h6 align-self-end mb-1">/mo</span>
+                        </div>
+                        <div class="pricing-features text-start">
+                            <ul class="feature list-unstyled py-4 p-3 mb-0">
+                                <li class="feature-list text-muted"><i data-feather="arrow-right-circle"
+                                        class="fea icon-sm text-dark me-2"></i>Full Access</li>
+                                <li class="feature-list text-muted mt-2"><i data-feather="arrow-right-circle"
+                                        class="fea icon-sm text-dark me-2"></i>Enhanced Security</li>
+                                <li class="feature-list text-muted mt-2"><i data-feather="arrow-right-circle"
+                                        class="fea icon-sm text-dark me-2"></i>Source Files</li>
+                                <li class="feature-list text-muted mt-2"><i data-feather="arrow-right-circle"
+                                        class="fea icon-sm text-dark me-2"></i>1 Domain Free</li>
+                                <li class="feature-list text-muted mt-2"><i data-feather="arrow-right-circle"
+                                        class="fea icon-sm text-dark me-2"></i>Free Appointments</li>
+                                <li class="feature-list text-muted mt-2"><i data-feather="arrow-right-circle"
+                                        class="fea icon-sm text-dark me-2"></i>Free Installment</li>
+                            </ul>
+                            <div class="border-top text-center py-4">
+                                <a href="javascript:void(0)" class="btn btn-dark">Free Signup</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!--end price three-->
+                </div>
+                <!--end col-->
+
+                <div class="col-lg-3 col-md-6 col-12 mt-4 pt-2">
+                    <div class="pricing text-center rounded overflow-hidden shadow">
+                        <div class="price-header bg-dark pt-5 pb-5">
+                            <h5 class="price-title text-white">Professional</h5>
+                            <p class="mb-0 text-white-50">Suitable for Regular</p>
+                        </div>
+                        <div class="d-flex justify-content-center bg-light border-bottom py-4">
+                            <span class="h6 mb-0">$</span>
+                            <span class="price h4 mb-0 ms-1">9.99</span>
+                            <span class="h6 align-self-end mb-1">/mo</span>
+                        </div>
+                        <div class="pricing-features text-start">
+                            <ul class="feature list-unstyled py-4 p-3 mb-0">
+                                <li class="feature-list text-muted"><i data-feather="arrow-right-circle"
+                                        class="fea icon-sm text-dark me-2"></i>Full Access</li>
+                                <li class="feature-list text-muted mt-2"><i data-feather="arrow-right-circle"
+                                        class="fea icon-sm text-dark me-2"></i>Enhanced Security</li>
+                                <li class="feature-list text-muted mt-2"><i data-feather="arrow-right-circle"
+                                        class="fea icon-sm text-dark me-2"></i>Source Files</li>
+                                <li class="feature-list text-muted mt-2"><i data-feather="arrow-right-circle"
+                                        class="fea icon-sm text-dark me-2"></i>1 Domain Free</li>
+                                <li class="feature-list text-muted mt-2"><i data-feather="arrow-right-circle"
+                                        class="fea icon-sm text-dark me-2"></i>Free Appointments</li>
+                                <li class="feature-list text-muted mt-2"><i data-feather="arrow-right-circle"
+                                        class="fea icon-sm text-dark me-2"></i>Free Installment</li>
+                            </ul>
+                            <div class="border-top text-center py-4">
+                                <a href="javascript:void(0)" class="btn btn-dark">Subscribe Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!--end price three-->
+                </div>
+                <!--end col-->
+
+                <div class="col-lg-3 col-md-6 col-12 mt-4 pt-2">
+                    <div class="pricing text-center rounded overflow-hidden shadow-lg bg-light">
+                        <div class="price-header bg-primary pt-5 pb-5">
+                            <h5 class="price-title text-white">Standard</h5>
+                            <p class="mb-0 text-light">Suitable for Business</p>
+                        </div>
+                        <div class="d-flex justify-content-center bg-light border-bottom py-5">
+                            <span class="h6 mb-0">$</span>
+                            <span class="price h4 mb-0 ms-1">19.99</span>
+                            <span class="h6 align-self-end mb-1">/mo</span>
+                        </div>
+                        <div class="pricing-features text-start">
+                            <ul class="feature list-unstyled py-4 p-3 mb-0">
+                                <li class="feature-list text-muted"><i data-feather="arrow-right-circle"
+                                        class="fea icon-sm text-primary me-2"></i>Full Access</li>
+                                <li class="feature-list text-muted mt-2"><i data-feather="arrow-right-circle"
+                                        class="fea icon-sm text-primary me-2"></i>Enhanced Security</li>
+                                <li class="feature-list text-muted mt-2"><i data-feather="arrow-right-circle"
+                                        class="fea icon-sm text-primary me-2"></i>Source Files</li>
+                                <li class="feature-list text-muted mt-2"><i data-feather="arrow-right-circle"
+                                        class="fea icon-sm text-primary me-2"></i>1 Domain Free</li>
+                                <li class="feature-list text-muted mt-2"><i data-feather="arrow-right-circle"
+                                        class="fea icon-sm text-primary me-2"></i>Free Appointments</li>
+                                <li class="feature-list text-muted mt-2"><i data-feather="arrow-right-circle"
+                                        class="fea icon-sm text-primary me-2"></i>Free Installment</li>
+                            </ul>
+                            <div class="border-top text-center py-5">
+                                <a href="javascript:void(0)" class="btn btn-primary">Buy Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!--end price three-->
+                </div>
+                <!--end col-->
+
+                <div class="col-lg-3 col-md-6 col-12 mt-4 pt-2">
+                    <div class="pricing text-center rounded overflow-hidden shadow">
+                        <div class="price-header bg-dark pt-5 pb-5">
+                            <h5 class="price-title text-white">Premium</h5>
+                            <p class="mb-0 text-white-50">Suitable for Premium</p>
+                        </div>
+                        <div class="d-flex justify-content-center bg-light border-bottom py-4">
+                            <span class="h6 mb-0">$</span>
+                            <span class="price h4 mb-0 ms-1">29.99</span>
+                            <span class="h6 align-self-end mb-1">/mo</span>
+                        </div>
+                        <div class="pricing-features text-start">
+                            <ul class="feature list-unstyled py-4 p-3 mb-0">
+                                <li class="feature-list text-muted"><i data-feather="arrow-right-circle"
+                                        class="fea icon-sm text-dark me-2"></i>Full Access</li>
+                                <li class="feature-list text-muted mt-2"><i data-feather="arrow-right-circle"
+                                        class="fea icon-sm text-dark me-2"></i>Enhanced Security</li>
+                                <li class="feature-list text-muted mt-2"><i data-feather="arrow-right-circle"
+                                        class="fea icon-sm text-dark me-2"></i>Source Files</li>
+                                <li class="feature-list text-muted mt-2"><i data-feather="arrow-right-circle"
+                                        class="fea icon-sm text-dark me-2"></i>1 Domain Free</li>
+                                <li class="feature-list text-muted mt-2"><i data-feather="arrow-right-circle"
+                                        class="fea icon-sm text-dark me-2"></i>Free Appointments</li>
+                                <li class="feature-list text-muted mt-2"><i data-feather="arrow-right-circle"
+                                        class="fea icon-sm text-dark me-2"></i>Free Installment</li>
+                            </ul>
+                            <div class="border-top text-center py-4">
+                                <a href="javascript:void(0)" class="btn btn-dark">Buy Premium</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!--end price three-->
+                </div>
+                <!--end col-->
+            </div>
+            <!--end row-->
+        </div>
+        <!--end container-->
+    </section>
+    <!--end section-->
+    <!-- Price End -->
+
+    <!-- Team Start -->
+    <section class="section bg-light" id="team">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12">
+                    <div class="section-title text-center mb-4 pb-2">
+                        <span class="badge bg-soft-primary text-uppercase text-primary py-2 px-3 rounded-pill mb-2">what special</span>
+                        <h3 class="title text-capitalize mb-4">Management Team</h3>
+
+                        <p class="para-desc mx-auto text-muted mb-0">We are so excited and proud of our business. It's
+                            really easy to create a landing page for your awesome business.</p>
+                    </div>
+                </div>
+                <!--end col-->
+            </div>
+            <!--end row-->
+
+            <div class="row">
+                <div class="col-lg-3 col-md-6 col-12 mt-4 pt-2">
+                    <div class="team-member text-center position-relative overflow-hidden mb-4 shadow rounded">
+                        <div class="member-pic position-relative">
+                            <img src="images/team/1.jpg" class="img-fluid d-block mx-auto" alt="img">
+                            <div class="team-overlay">
+                                <div class="team-info text-center">
+                                    <h5 class="member-name"><a href="page-team-detail.html"
+                                            class="text-white mb-0">Steve Mathew</a></h5>
+                                    <span class="text-white-50 fs-6">Founder & CEO</span>
+                                    <div class="mt-2">
+                                        <ul class="list-unstyled social-icons mb-0">
+                                            <li class="list-inline-item"><a href="#"><i class="mdi mdi-facebook"
+                                                        title="facebook"></i></a></li>
+                                            <li class="list-inline-item"><a href="#"><i class="mdi mdi-linkedin"
+                                                        title="linkedin"></i></a></li>
+                                            <li class="list-inline-item"><a href="#"><i class="mdi mdi-instagram"
+                                                        title="instagram"></i></a></li>
+                                            <li class="list-inline-item"><a href="#"><i class="mdi mdi-twitter"
+                                                        title="twitter"></i></a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--end col-->
+
+                <div class="col-lg-3 col-md-6 col-12 mt-4 pt-2">
+                    <div class="team-member text-center position-relative overflow-hidden mb-4 shadow rounded">
+                        <div class="member-pic position-relative">
+                            <img src="images/team/2.jpg" class="img-fluid d-block mx-auto" alt="img">
+                            <div class="team-overlay">
+                                <div class="team-info text-center">
+                                    <h5 class="member-name"><a href="page-team-detail.html"
+                                            class="text-white mb-0">Jonny Ray</a></h5>
+                                    <span class="text-white-50 fs-6">Co-Founder</span>
+                                    <div class="mt-2">
+                                        <ul class="list-unstyled social-icons mb-0">
+                                            <li class="list-inline-item"><a href="#"><i class="mdi mdi-facebook"
+                                                        title="facebook"></i></a></li>
+                                            <li class="list-inline-item"><a href="#"><i class="mdi mdi-linkedin"
+                                                        title="linkedin"></i></a></li>
+                                            <li class="list-inline-item"><a href="#"><i class="mdi mdi-instagram"
+                                                        title="instagram"></i></a></li>
+                                            <li class="list-inline-item"><a href="#"><i class="mdi mdi-twitter"
+                                                        title="twitter"></i></a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--end col-->
+
+                <div class="col-lg-3 col-md-6 col-12 mt-4 pt-2">
+                    <div class="team-member text-center position-relative overflow-hidden mb-4 shadow rounded">
+                        <div class="member-pic position-relative">
+                            <img src="images/team/4.jpg" class="img-fluid d-block mx-auto" alt="img">
+                            <div class="team-overlay">
+                                <div class="team-info text-center">
+                                    <h5 class="member-name"><a href="page-team-detail.html"
+                                            class="text-white mb-0">Sushy Depp</a></h5>
+                                    <span class="text-white-50 fs-6">Manager</span>
+                                    <div class="mt-2">
+                                        <ul class="list-unstyled social-icons mb-0">
+                                            <li class="list-inline-item"><a href="#"><i class="mdi mdi-facebook"
+                                                        title="facebook"></i></a></li>
+                                            <li class="list-inline-item"><a href="#"><i class="mdi mdi-linkedin"
+                                                        title="linkedin"></i></a></li>
+                                            <li class="list-inline-item"><a href="#"><i class="mdi mdi-instagram"
+                                                        title="instagram"></i></a></li>
+                                            <li class="list-inline-item"><a href="#"><i class="mdi mdi-twitter"
+                                                        title="twitter"></i></a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--end col-->
+
+                <div class="col-lg-3 col-md-6 col-12 mt-4 pt-2">
+                    <div class="team-member text-center position-relative overflow-hidden mb-4 shadow rounded">
+                        <div class="member-pic position-relative">
+                            <img src="images/team/3.jpg" class="img-fluid d-block mx-auto" alt="img">
+                            <div class="team-overlay">
+                                <div class="team-info text-center">
+                                    <h5 class="member-name"><a href="page-team-detail.html"
+                                            class="text-white mb-0">Drany Perk</a></h5>
+                                    <span class="text-white-50 fs-6">Senior Designer</span>
+                                    <div class="mt-2">
+                                        <ul class="list-unstyled social-icons mb-0">
+                                            <li class="list-inline-item"><a href="#"><i class="mdi mdi-facebook"
+                                                        title="facebook"></i></a></li>
+                                            <li class="list-inline-item"><a href="#"><i class="mdi mdi-linkedin"
+                                                        title="linkedin"></i></a></li>
+                                            <li class="list-inline-item"><a href="#"><i class="mdi mdi-instagram"
+                                                        title="instagram"></i></a></li>
+                                            <li class="list-inline-item"><a href="#"><i class="mdi mdi-twitter"
+                                                        title="twitter"></i></a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--end col-->
+            </div>
+            <!--end row-->
+        </div>
+        <!--end container-->
+    </section>
+    <!--end section-->
+    <!-- Team End -->
+
+
+    <!-- Blog Start -->
+    <section class="section" id="blog">
+        <div class="page-triangle triangle-light"></div>
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12">
+                    <div class="section-title text-center mb-4 pb-2">
+
+                        <span class="badge bg-soft-primary text-uppercase text-primary py-2 px-3 rounded-pill mb-2">some news</span>
+                        <h3 class="title text-capitalize mb-4">News & Announcements</h3>
+
+                        <p class="para-desc mx-auto text-muted mb-0">We are so excited and proud of our business. It's
+                            really easy to create a landing page for your awesome business.</p>
+                    </div>
+                </div>
+                <!--end col-->
+            </div>
+            <!--end row-->
+
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mt-4 pt-2">
+                    <div class="card blog blog-primary shadow rounded overflow-hidden border-0">
+                        <div class="card-img image position-relative overflow-hidden">
+                            <div class="position-relative overflow-hidden mx-4 mt-4 rounded">
+                                <img src="images/blog/01.jpg" class="img-fluid" alt="">
+                                <div class="bg">
+                                    <div class="bg-overlay bg-gradient"></div>
+                                </div>
+                            </div>
+                            <div class="blog-tag">
+                                <a href="blog-detail.html" class="badge bg-primary text-white"><i
+                                        class="mdi mdi-tag me-2"></i>BUSINESS</a>
+                            </div>
+
+                            <div class="link">
+                                <a href="#" class="read-more text-white fs-6">Read More</a>
+                            </div>
+                        </div>
+                        <div class="card-body content p-0">
+                            <div class="p-4">
+                                <a href="blog-detail.html" class="h5 title text-dark d-block mb-0">Building Your
+                                    Corporate Identity For Business</a>
+                                <p class="text-muted mt-2 mb-0">The most well-known dummy text is the 'Lorem Ipsum', in
+                                    the 16th century.</p>
+                            </div>
+                            <div class="post-footer border-top p-3">
+                                <ul class="post-meta list-unstyled list-inline mb-0">
+                                    <li class="list-inline-item float-end"><a href="#" class="text-dark"> <i
+                                                class="mdi mdi-comment-outline me-2 text-primary"></i>8 Comments</a>
+                                    </li>
+                                    <li class="list-inline-item"><a href="#" class="text-dark"><i
+                                                class="mdi mdi-heart-outline me-2 text-primary"></i> 400 Like</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- end col -->
+
+                <div class="col-lg-4 col-md-6 mt-4 pt-2">
+                    <div class="card blog blog-primary shadow rounded overflow-hidden border-0">
+                        <div class="card-img image position-relative overflow-hidden">
+                            <div class="position-relative overflow-hidden mx-4 mt-4 rounded">
+                                <img src="images/blog/02.jpg" class="img-fluid" alt="">
+                                <div class="bg">
+                                    <div class="bg-overlay bg-gradient"></div>
+                                </div>
+                            </div>
+                            <div class="blog-tag">
+                                <a href="blog-detail.html" class="badge bg-primary text-white"><i
+                                        class="mdi mdi-tag me-2"></i>FINANCE</a>
+                            </div>
+
+                            <div class="link">
+                                <a href="#" class="read-more text-white fs-6">Read More</a>
+                            </div>
+                        </div>
+                        <div class="card-body content p-0">
+                            <div class="p-4">
+                                <a href="blog-detail.html" class="h5 title text-dark d-block mb-0">Connect Yourself With
+                                    Corporate Recruiters</a>
+                                <p class="text-muted mt-2 mb-0">The most well-known dummy text is the 'Lorem Ipsum', in
+                                    the 16th century.</p>
+                            </div>
+                            <div class="post-footer border-top p-3">
+                                <ul class="post-meta list-unstyled list-inline mb-0">
+                                    <li class="list-inline-item float-end"><a href="#" class="text-dark"> <i
+                                                class="mdi mdi-comment-outline me-2 text-primary"></i>6 Comments</a>
+                                    </li>
+                                    <li class="list-inline-item"><a href="#" class="text-dark"><i
+                                                class="mdi mdi-heart-outline me-2 text-primary"></i> 620 Like</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- end col -->
+
+                <div class="col-lg-4 col-md-6 mt-4 pt-2">
+                    <div class="card blog blog-primary shadow rounded overflow-hidden border-0">
+                        <div class="card-img image position-relative overflow-hidden">
+                            <div class="position-relative overflow-hidden mx-4 mt-4 rounded">
+                                <img src="images/blog/03.jpg" class="img-fluid" alt="">
+                                <div class="bg">
+                                    <div class="bg-overlay bg-gradient"></div>
+                                </div>
+                            </div>
+                            <div class="blog-tag">
+                                <a href="blog-detail.html" class="badge bg-primary text-white"><i
+                                        class="mdi mdi-tag me-2"></i>INVESTMENT</a>
+                            </div>
+
+                            <div class="link">
+                                <a href="#" class="read-more text-white fs-6">Read More</a>
+                            </div>
+                        </div>
+                        <div class="card-body content p-0">
+                            <div class="p-4">
+                                <a href="blog-detail.html" class="h5 title text-dark d-block mb-0">Information You
+                                    Should Know For Business</a>
+                                <p class="text-muted mt-2 mb-0">The most well-known dummy text is the 'Lorem Ipsum', in
+                                    the 16th century.</p>
+                            </div>
+                            <div class="post-footer border-top p-3">
+                                <ul class="post-meta list-unstyled list-inline mb-0">
+                                    <li class="list-inline-item float-end"><a href="#" class="text-dark"> <i
+                                                class="mdi mdi-comment-outline me-2 text-primary"></i>9 Comments</a>
+                                    </li>
+                                    <li class="list-inline-item"><a href="#" class="text-dark"><i
+                                                class="mdi mdi-heart-outline me-2 text-primary"></i> 923 Like</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- end col -->
+            </div>
+            <!-- end row -->
+        </div>
+        <!-- end container -->
+    </section>
+    <!-- Blog End -->
+
+    <!-- Partner Start -->
+    <section class="section-two bg-light">
+        <div class="page-triangle"></div>
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="tiny-five-item">
+                        <div class="tiny-slide">
+                            <img src="images/testi/01.png" class="img-fluid mx-auto d-block" alt="clients">
+                        </div>
+                        <div class="tiny-slide">
+                            <img src="images/testi/02.png" class="img-fluid mx-auto d-block" alt="clients">
+                        </div>
+                        <div class="tiny-slide">
+                            <img src="images/testi/02.png" class="img-fluid mx-auto d-block" alt="clients">
+                        </div>
+                        <div class="tiny-slide">
+                            <img src="images/testi/03.png" class="img-fluid mx-auto d-block" alt="clients">
+                        </div>
+                        <div class="tiny-slide">
+                            <img src="images/testi/04.png" class="img-fluid mx-auto d-block" alt="clients">
+                        </div>
+                        <div class="tiny-slide">
+                            <img src="images/testi/05.png" class="img-fluid mx-auto d-block" alt="clients">
+                        </div>
+                        <div class="tiny-slide">
+                            <img src="images/testi/06.png" class="img-fluid mx-auto d-block" alt="clients">
+                        </div>
+                        <div class="tiny-slide">
+                            <img src="images/testi/07.png" class="img-fluid mx-auto d-block" alt="clients">
+                        </div>
+                        <div class="tiny-slide">
+                            <img src="images/testi/08.png" class="img-fluid mx-auto d-block" alt="clients">
+                        </div>
+                        <div class="tiny-slide">
+                            <img src="images/testi/09.png" class="img-fluid mx-auto d-block" alt="clients">
+                        </div>
+                        <div class="tiny-slide">
+                            <img src="images/testi/10.png" class="img-fluid mx-auto d-block" alt="clients">
+                        </div>
+                    </div>
+                </div>
+                <!--end col-->
+            </div>
+            <!--end row-->
+        </div>
+        <!--end container-->
+    </section>
+    <!--end section-->
+    <!-- Partner End -->
+
+    <!-- Footer Start -->
+    <footer class="footer bg-dark">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-12 mb-0 mb-md-4 pb-0 pb-md-2">
+                    <a href="#" class="logo-footer">
+                        <img src="images/logo-light.png" height="24" alt="">
+                    </a>
+                    <p class="mt-4 text-white-50">Using this template you can make beautiful landing pages without any
+                        major hardwork.</p>
+
+                    <div class="mt-3">
+                        <ul class="list-unstyled footer-icon social mb-0">
+                            <li class="list-inline-item mb-0"><a href="" class="rounded icon-sm"><i
+                                        data-feather="facebook" class="fea icon-sm"></i></a></li>
+                            <li class="list-inline-item mb-0"><a href="" class="rounded icon-sm"><i
+                                        data-feather="instagram" class="fea icon-sm"></i></a></li>
+                            <li class="list-inline-item mb-0"><a href="" class="rounded icon-sm"><i
+                                        data-feather="twitter" class="fea icon-sm"></i></a></li>
+                            <li class="list-inline-item mb-0"><a href="" class="rounded icon-sm"><i
+                                        data-feather="linkedin" class="fea icon-sm"></i></a></li>
+                            <li class="list-inline-item mb-0"><a href="" class="rounded icon-sm"><i
+                                        data-feather="dribbble" class="fea icon-sm"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+                <!--end col-->
+
+                <div class="col-lg-2 col-md-4 col-12 mt-4 mt-sm-0 pt-2 pt-sm-0">
+                    <h4 class="text-light footer-head">Company</h4>
+                    <ul class="list-unstyled footer-list mt-4">
+                        <li><a href="#" class="text-foot fs-6"><i class="mdi mdi-chevron-right"></i> Aboutus</a></li>
+                        <li><a href="#" class="text-foot fs-6"><i class="mdi mdi-chevron-right"></i> Services</a></li>
+                        <li><a href="#" class="text-foot fs-6"><i class="mdi mdi-chevron-right"></i> Team</a></li>
+                        <li><a href="#" class="text-foot fs-6"><i class="mdi mdi-chevron-right"></i> Pricing</a></li>
+                        <li><a href="#" class="text-foot fs-6"><i class="mdi mdi-chevron-right"></i> Features</a></li>
+                    </ul>
+                </div>
+                <!--end col-->
+
+                <div class="col-lg-3 col-md-4 col-12 mt-4 mt-sm-0 pt-2 pt-sm-0">
+                    <h4 class="text-light footer-head">Usefull Links</h4>
+                    <ul class="list-unstyled footer-list mt-4">
+                        <li><a href="#" class="text-foot fs-6"><i class="mdi mdi-chevron-right"></i> Privacy
+                                Protection</a></li>
+                        <li><a href="#" class="text-foot fs-6"><i class="mdi mdi-chevron-right"></i> Safe Payments</a>
+                        </li>
+                        <li><a href="#" class="text-foot fs-6"><i class="mdi mdi-chevron-right"></i> Terms of
+                                Services</a></li>
+                        <li><a href="#" class="text-foot fs-6"><i class="mdi mdi-chevron-right"></i> Documentation</a>
+                        </li>
+                        <li><a href="#" class="text-foot fs-6"><i class="mdi mdi-chevron-right"></i> Privacy Policy</a>
+                        </li>
+                    </ul>
+                </div>
+                <!--end col-->
+
+                <div class="col-lg-3 col-md-4 col-12 mt-4 mt-sm-0 pt-2 pt-sm-0">
+                    <h4 class="text-light fw-normal footer-head mb-4">Bizcell Store</h4>
+                    <ul class="list-unstyled footer-list">
+                        <li class="fs-6"><i class="mdi mdi-map-marker me-2"></i> 3/2/64 Mongus Street, UK</li>
+                        <li class="fs-6"><i class="mdi mdi-email me-2"></i> name@domain.com</li>
+                        <li class="fs-6"><i class="mdi mdi-phone me-2"></i> +(125) 215-4561</li>
+                        <li class="fs-6"><i class="mdi mdi-earth me-2"></i> www.yourdomain.com</li>
+                        <li class="fs-6"><i class="mdi mdi-twitter me-2"></i> yourname_tweet</li>
+                    </ul>
+
+                </div>
+                <!--end col-->
+            </div>
+            <!--end row-->
+        </div>
+        <!--end container-->
+    </footer>
+    <!--end footer-->
+
+    <footer class="footer footer-bar bg-dark border-top">
+        <div class="container text-center">
+            <div class="row align-items-center">
+                <div class="col-sm-6">
+                    <div class="text-sm-start">
+                        <p class="mb-0">Â© <script>
+                                document.write(new Date().getFullYear())
+                            </script> Bizcell. Design with <i class="mdi mdi-heart text-danger"></i> by <a
+                                href="https://shreethemes.in/" target="_blank" class="text-reset">Shreethemes</a>.</p>
+                    </div>
+                </div>
+                <div class="col-sm-6 mt-4 mt-sm-0 pt-2 pt-sm-0">
+                    <ul class="list-unstyled text-sm-end mb-0">
+                        <li class="list-inline-item"><a href="javascript:void(0)"><img
+                                    src="images/footer/american-ex.png" class="avatar avatar-ex-sm"
+                                    title="American Express" alt=""></a></li>
+                        <li class="list-inline-item"><a href="javascript:void(0)"><img src="images/footer/discover.png"
+                                    class="avatar avatar-ex-sm" title="Discover" alt=""></a></li>
+                        <li class="list-inline-item"><a href="javascript:void(0)"><img
+                                    src="images/footer/master-card.png" class="avatar avatar-ex-sm" title="Master Card"
+                                    alt=""></a></li>
+                        <li class="list-inline-item"><a href="javascript:void(0)"><img src="images/footer/paypal.png"
+                                    class="avatar avatar-ex-sm" title="Paypal" alt=""></a></li>
+                        <li class="list-inline-item"><a href="javascript:void(0)"><img src="images/footer/visa.png"
+                                    class="avatar avatar-ex-sm" title="Visa" alt=""></a></li>
+                    </ul>
+                </div>
+                <!--end col-->
+
+
+            </div>
+        </div>
+        <!--end container-->
+    </footer>
+    <!--end footer-->
+    <!-- Footer End -->
+
+
+    <!-- Style switcher -->
+    <div id="style-switcher" class="bg-light border p-3 pt-2 pb-2" onclick="toggleSwitcher()">
+        <div>
+            <h6 class="title text-center">Select Your Color</h6>
+            <ul class="pattern">
+                <li class="list-inline-item">
+                    <a class="color1" href="javascript: void(0);" onclick="setColor('default')"></a>
+                </li>
+                <li class="list-inline-item">
+                    <a class="color2" href="javascript: void(0);" onclick="setColor('blue')"></a>
+                </li>
+                <li class="list-inline-item">
+                    <a class="color3" href="javascript: void(0);" onclick="setColor('yellow')"></a>
+                </li>
+                <li class="list-inline-item">
+                    <a class="color4" href="javascript: void(0);" onclick="setColor('dark-pink')"></a>
+                </li>
+                <li class="list-inline-item">
+                    <a class="color5" href="javascript: void(0);" onclick="setColor('orange')"></a>
+                </li>
+                <li class="list-inline-item">
+                    <a class="color6" href="javascript: void(0);" onclick="setColor('brown')"></a>
+                </li>
+                <li class="list-inline-item">
+                    <a class="color7" href="javascript: void(0);" onclick="setColor('green')"></a>
+                </li>
+                <li class="list-inline-item">
+                    <a class="color8" href="javascript: void(0);" onclick="setColor('purple')"></a>
+                </li>
+                <li class="list-inline-item">
+                    <a class="color9" href="javascript: void(0);" onclick="setColor('firozi')"></a>
+                </li>
+            </ul>
+        </div>
+        <div class="bottom">
+            <a href="javascript: void(0);" class="settings bg-white shadow d-block"><i
+                    class="mdi mdi-cog ms-1 mdi-24px position-absolute mdi-spin text-primary"></i></a>
+        </div>
+    </div>
+    <!-- end Style switcher -->
+
+    <!-- Back to top -->
+    <a href="#" class="back-to-top rounded-pill text-center" id="back-to-top">
+        <i class="mdi mdi-chevron-up d-block"> </i>
+    </a>
+    <!-- Back to top -->
+
+    <!-- javascript -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!-- SLIDER -->
+    <script src="js/tiny-slider.js"></script>
+    <script src="js/tiny-slider-init.js"></script>
+    <!-- play-btn -->
+    <script src="js/tobii.min.js"></script>
+    <!-- PARALLAX -->
+    <script src="js/parallax.js"></script>
+    <!-- BACKGROUND -->
+    <script src="js/easy_background.js"></script>
+    <!-- Switcher -->
+    <script src="js/switcher.js"></script>
+    <script src="js/feather.min.js"></script>
+    <!-- Main Js -->
+    <script src="js/plugins.init.js"></script>
+    <script src="js/app.js"></script>
+    <script>
+        easy_background("#hero-images", {
+            slide: ["images/bg/bg01.jpg", "images/bg/bg02.jpg", "images/bg/bg03.jpg"],
+            delay: [5000, 5000, 5000]
+        });
+    </script>
+
+</body>
+
+</html>

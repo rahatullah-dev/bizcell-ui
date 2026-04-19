@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Meta -->
+  <title>BizCell – Digital, Business & Technology Consulting</title>
+  <meta name="description"
+    content="BizCell provides professional digital, business & technology consulting for business resilience. Web development, creative design, and more." />
+  <meta name="keywords" content="business consulting, web development, digital marketing, technology, bizcell" />
+  <meta name="author" content="BizCell" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="BizCell – Digital, Business & Technology Consulting" />
+  <meta property="og:description" content="Professional advice & proper service for your project." />
+  <meta property="og:type" content="website" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="https://shreethemes.in/bizcell/layouts/images/favicon.ico" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,300;6..12,400;6..12,600;6..12,700;6..12,800&family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <!-- Remix Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- ==========================================
+       PAGE LOADER
+       ========================================== -->
+  <div id="loader">
+    <div class="spinner">
+      <div class="dot1"></div>
+      <div class="dot2"></div>
+    </div>
+  </div>
+
+
+  <!-- ==========================================
+       NAVBAR
+       ========================================== -->
+  <nav id="navbar" class="transparent" aria-label="Main Navigation">
+    <div class="container navbar-inner">
+
+      <!-- Logo -->
+      <a href="#hero" class="navbar-logo" aria-label="BizCell Home">
+        <img class="logo-light" src="https://shreethemes.in/bizcell/layouts/images/logo-light.png"
+          alt="BizCell Logo Light" />
+        <img class="logo-dark" src="https://shreethemes.in/bizcell/layouts/images/logo-dark.png"
+          alt="BizCell Logo Dark" />
+      </a>
+
+      <!-- Desktop Menu -->
+      <ul class="navbar-menu" role="list">
+        <li><a href="#hero" id="nav-home">Home</a></li>
+        <li><a href="#about" id="nav-about">About</a></li>
+        <li><a href="#services" id="nav-services">Services</a></li>
+        <li><a href="#team" id="nav-team">Team</a></li>
+        <li><a href="#blog" id="nav-blog">Blog</a></li>
+        <li><a href="#contact" id="nav-contact" class="btn-nav">Contact Us</a></li>
+      </ul>
+
+      <!-- Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Open mobile menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Navigation -->
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile Navigation">
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#testimonials">Testimonials</a>
+    <a href="#team">Team</a>
+    <a href="#blog">Blog</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+
+  <!-- ==========================================
+       HERO SECTION
+       ========================================== -->
+  <section id="hero" aria-label="Hero Section">
+
+    <!-- Slide backgrounds loaded from BizCell assets -->
+    <div class="hero-slides">
+      <div class="hero-slide" id="slide-1"
+        style="background-image: url('https://shreethemes.in/bizcell/layouts/images/bg/bg01.jpg');" aria-hidden="true">
+      </div>
+      <div class="hero-slide" id="slide-2"
+        style="background-image: url('https://shreethemes.in/bizcell/layouts/images/bg/bg02.jpg');" aria-hidden="true">
+      </div>
+      <div class="hero-slide" id="slide-3"
+        style="background-image: url('https://shreethemes.in/bizcell/layouts/images/bg/bg03.jpg');" aria-hidden="true">
+      </div>
+    </div>
+
+    <!-- Hero Content -->
+    <div class="container">
+      <div class="hero-content">
+        <span class="badge-hero">Welcome to BizCell</span>
+        <h1>Professional <span>Business</span> &amp; Technology Consulting</h1>
+        <p>Are you looking for professional advice &amp; proper service for your project? Digital, business &amp;
+          technology consulting for business resilience.</p>
+        <div class="hero-buttons">
+          <a href="#services" class="btn btn-primary" id="hero-cta-services">
+            <i class="ri-briefcase-line"></i> Our Services
+          </a>
+          <a href="#about" class="btn btn-white" id="hero-cta-about">
+            <i class="ri-information-line"></i> Learn More
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide Indicators -->
+    <div class="hero-indicators" role="tablist" aria-label="Slide indicators">
+      <button class="hero-dot" role="tab" aria-label="Slide 1"></button>
+      <button class="hero-dot" role="tab" aria-label="Slide 2"></button>
+      <button class="hero-dot" role="tab" aria-label="Slide 3"></button>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       PARTNERS STRIP
+       ========================================== -->
+  <section id="partners" aria-label="Our Partners">
+    <div class="container">
+      <div class="partners-inner">
+
+        <div class="partner-item reveal">
+          <div class="p-icon"><i class="ri-global-line"></i></div>
+          <div>
+            <h5>Globally Partners</h5>
+            <p>Trusted worldwide network</p>
+          </div>
+        </div>
+
+        <div class="partner-item reveal">
+          <div class="p-icon"><i class="ri-shield-check-line"></i></div>
+          <div>
+            <h5>Trusted Partners</h5>
+            <p>Reliable business alliances</p>
+          </div>
+        </div>
+
+        <div class="partner-item reveal">
+          <div class="p-icon"><i class="ri-trophy-line"></i></div>
+          <div>
+            <h5>Award Winning</h5>
+            <p>Recognized excellence</p>
+          </div>
+        </div>
+
+        <div class="partner-item reveal">
+          <div class="p-icon"><i class="ri-customer-service-2-line"></i></div>
+          <div>
+            <h5>24/7 Support</h5>
+            <p>Always here to help</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       ABOUT SECTION
+       ========================================== -->
+  <section id="about" aria-label="About Us">
+    <div class="container">
+      <div class="about-grid">
+
+        <!-- Image Side -->
+        <div class="about-img-wrap reveal">
+          <img src="https://shreethemes.in/bizcell/layouts/images/about/1.jpg" alt="About BizCell – Our team at work"
+            loading="lazy" />
+          <div class="about-img-badge">
+            <div class="num">15+</div>
+            <div class="lbl">Years Experience</div>
+          </div>
+        </div>
+
+        <!-- Text Side -->
+        <div class="about-content reveal">
+          <span class="badge">About Us</span>
+          <h2>We are so excited and proud of our business</h2>
+          <p>It's really easy to create a landing page for your awesome business. Phasellus ut condimentum diam, eget
+            tempus lorem. Morbi bibendum est quis arcu posuere condimentum.</p>
+          <p>Nullam justo eros, pellentesque a metus non, mattis volutpat libero. Praesent ornare felis ante, sit amet
+            porta felis pellentesque fermentum.</p>
+
+          <div class="about-features">
+            <div class="about-feature-item">
+              <div class="af-icon"><i class="ri-code-s-slash-line"></i></div>
+              <div>
+                <h5>Web Development</h5>
+                <p>Cutting-edge web solutions tailored to your business goals.</p>
+              </div>
+            </div>
+            <div class="about-feature-item">
+              <div class="af-icon"><i class="ri-smartphone-line"></i></div>
+              <div>
+                <h5>Responsive Layouts</h5>
+                <p>Pixel-perfect designs that look great on every device.</p>
+              </div>
+            </div>
+            <div class="about-feature-item">
+              <div class="af-icon"><i class="ri-palette-line"></i></div>
+              <div>
+                <h5>Creative Design</h5>
+                <p>Unique, beautiful interfaces that captivate your audience.</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="#services" class="btn btn-primary" id="about-read-more">
+            Read More <i class="ri-arrow-right-line"></i>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       SERVICES SECTION
+       ========================================== -->
+  <section id="services" aria-label="Our Services">
+    <div class="container">
+      <div class="section-title reveal">
+        <span class="badge">What We Do</span>
+        <h2>Why Choose Us?</h2>
+        <p>We are so excited and proud of our business. It's really easy to create a landing page for your awesome
+          business.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <article class="service-card reveal" id="service-web-dev">
+          <div class="service-icon"><i class="ri-code-s-slash-line"></i></div>
+          <h4>Web Development</h4>
+          <p>Various versions have evolved over the years, sometimes by on purpose injected and the like.</p>
+          <a href="#" class="read-more">Read More <i class="ri-arrow-right-line"></i></a>
+        </article>
+
+        <article class="service-card reveal" id="service-unique-exp">
+          <div class="service-icon"><i class="ri-user-star-line"></i></div>
+          <h4>Unique Experience</h4>
+          <p>Various versions have evolved over the years, sometimes by on purpose injected and the like.</p>
+          <a href="#" class="read-more">Read More <i class="ri-arrow-right-line"></i></a>
+        </article>
+
+        <article class="service-card reveal" id="service-responsive">
+          <div class="service-icon"><i class="ri-smartphone-line"></i></div>
+          <h4>Responsive Layouts</h4>
+          <p>Various versions have evolved over the years, sometimes by on purpose injected and the like.</p>
+          <a href="#" class="read-more">Read More <i class="ri-arrow-right-line"></i></a>
+        </article>
+
+        <article class="service-card reveal" id="service-design">
+          <div class="service-icon"><i class="ri-palette-line"></i></div>
+          <h4>Creative Design</h4>
+          <p>Various versions have evolved over the years, sometimes by on purpose injected and the like.</p>
+          <a href="#" class="read-more">Read More <i class="ri-arrow-right-line"></i></a>
+        </article>
+
+        <article class="service-card reveal" id="service-retina">
+          <div class="service-icon"><i class="ri-hd-line"></i></div>
+          <h4>Retina Ready Graphics</h4>
+          <p>Various versions have evolved over the years, sometimes by on purpose injected and the like.</p>
+          <a href="#" class="read-more">Read More <i class="ri-arrow-right-line"></i></a>
+        </article>
+
+        <article class="service-card reveal" id="service-fonts">
+          <div class="service-icon"><i class="ri-text-spacing"></i></div>
+          <h4>Customizable Fonts</h4>
+          <p>Various versions have evolved over the years, sometimes by on purpose injected and the like.</p>
+          <a href="#" class="read-more">Read More <i class="ri-arrow-right-line"></i></a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       CTA SECTION
+       ========================================== -->
+  <section id="cta" style="background-image: url('https://shreethemes.in/bizcell/layouts/images/bg/cta01.jpg');"
+    aria-label="Call to Action">
+    <div class="container">
+      <div class="cta-inner">
+        <div class="reveal">
+          <h2>Let's get Started!</h2>
+          <p>Paying attention to what our customers want and what they say is the most important value in BizCell.</p>
+        </div>
+        <div class="reveal">
+          <a href="#services" class="btn btn-white" id="cta-buy-now">
+            Buy Now <i class="ri-arrow-right-line"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       SPECIAL DEALS SECTION
+       ========================================== -->
+  <section id="deals" aria-label="Special Offers">
+    <div class="container">
+      <div class="section-title reveal">
+        <span class="badge">Special Offers</span>
+        <h2>Get some deals</h2>
+        <p>Grab our limited-time professional business solutions at exclusive prices.</p>
+      </div>
+
+      <div class="deals-grid">
+        <!-- Starter Deal -->
+        <article class="deal-card reveal" id="deal-starter">
+          <div class="deal-badge">Popular</div>
+          <div class="deal-header">
+            <h4>Starter</h4>
+            <div class="deal-price">
+              <span class="currency">$</span>
+              <span class="amount">19</span>
+              <span class="period">/mo</span>
+            </div>
+          </div>
+          <div class="deal-body">
+            <ul>
+              <li><i class="ri-checkbox-circle-fill"></i> 1 Domain Name</li>
+              <li><i class="ri-checkbox-circle-fill"></i> 5 Email Accounts</li>
+              <li><i class="ri-checkbox-circle-fill"></i> 24/7 Support</li>
+              <li><i class="ri-checkbox-circle-fill"></i> Free Setup</li>
+            </ul>
+            <a href="#" class="btn btn-primary w-100">Get Started</a>
+          </div>
+        </article>
+
+        <!-- Professional Deal -->
+        <article class="deal-card reveal featured" id="deal-pro">
+          <div class="deal-badge">Best Value</div>
+          <div class="deal-header">
+            <h4>Professional</h4>
+            <div class="deal-price">
+              <span class="currency">$</span>
+              <span class="amount">49</span>
+              <span class="period">/mo</span>
+            </div>
+          </div>
+          <div class="deal-body">
+            <ul>
+              <li><i class="ri-checkbox-circle-fill"></i> 5 Domain Names</li>
+              <li><i class="ri-checkbox-circle-fill"></i> Unlimited Emails</li>
+              <li><i class="ri-checkbox-circle-fill"></i> Priority Support</li>
+              <li><i class="ri-checkbox-circle-fill"></i> Free SEO Audit</li>
+            </ul>
+            <a href="#" class="btn btn-white w-100">Unlock Deal</a>
+          </div>
+        </article>
+
+        <!-- Enterprise Deal -->
+        <article class="deal-card reveal" id="deal-enterprise">
+          <div class="deal-header">
+            <h4>Enterprise</h4>
+            <div class="deal-price">
+              <span class="currency">$</span>
+              <span class="amount">99</span>
+              <span class="period">/mo</span>
+            </div>
+          </div>
+          <div class="deal-body">
+            <ul>
+              <li><i class="ri-checkbox-circle-fill"></i> Unlimited Domains</li>
+              <li><i class="ri-checkbox-circle-fill"></i> Dedicated Manager</li>
+              <li><i class="ri-checkbox-circle-fill"></i> 1:1 Consulting</li>
+              <li><i class="ri-checkbox-circle-fill"></i> Custom Solutions</li>
+            </ul>
+            <a href="#" class="btn btn-primary w-100">Contact Sales</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       TESTIMONIALS SECTION
+       ========================================== -->
+
+  <section id="testimonials"
+    style="background-image: url('https://shreethemes.in/bizcell/layouts/images/bg/bg-testi.jpg');"
+    aria-label="Testimonials">
+    <div class="container">
+      <div class="section-title reveal">
+        <span class="badge" style="background:rgba(255,255,255,.15);color:#fff;">What Clients Say</span>
+        <h2>Client Testimonials</h2>
+        <p>It seems that only fragments of the original text remain in the Lorem Ipsum texts used today.</p>
+      </div>
+
+      <div class="testi-slider-wrap reveal">
+        <div class="testi-slider" id="testiSlider">
+
+          <!-- Card 1 -->
+          <div class="testi-card">
+            <div class="testi-inner">
+              <div class="testi-quote"><i class="ri-double-quotes-l"></i></div>
+              <div class="testi-stars">
+                <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+              </div>
+              <p class="testi-text">" It seems that only fragments of the original text remain in the Lorem Ipsum texts
+                used today. One may speculate that over the course of time certain. "</p>
+              <div class="testi-user">
+                <img src="https://shreethemes.in/bizcell/layouts/images/testi/01.jpg" alt="Benny Berds"
+                  loading="lazy" />
+                <div>
+                  <h5>Benny Berds</h5>
+                  <span>Businessman</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="testi-card">
+            <div class="testi-inner">
+              <div class="testi-quote"><i class="ri-double-quotes-l"></i></div>
+              <div class="testi-stars">
+                <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i><i class="ri-star-half-fill"></i>
+              </div>
+              <p class="testi-text">" It seems that only fragments of the original text remain in the Lorem Ipsum texts
+                used today. One may speculate that over the course of time certain. "</p>
+              <div class="testi-user">
+                <img src="https://shreethemes.in/bizcell/layouts/images/testi/02.jpg" alt="Jane Wran" loading="lazy" />
+                <div>
+                  <h5>Jane Wran</h5>
+                  <span>Director</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="testi-card">
+            <div class="testi-inner">
+              <div class="testi-quote"><i class="ri-double-quotes-l"></i></div>
+              <div class="testi-stars">
+                <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+              </div>
+              <p class="testi-text">" It seems that only fragments of the original text remain in the Lorem Ipsum texts
+                used today. One may speculate that over the course of time certain. "</p>
+              <div class="testi-user">
+                <img src="https://shreethemes.in/bizcell/layouts/images/testi/03.jpg" alt="Barb Tomfield"
+                  loading="lazy" />
+                <div>
+                  <h5>Barb Tomfield</h5>
+                  <span>Manager</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="testi-card">
+            <div class="testi-inner">
+              <div class="testi-quote"><i class="ri-double-quotes-l"></i></div>
+              <div class="testi-stars">
+                <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i><i class="ri-star-line"></i>
+              </div>
+              <p class="testi-text">" It seems that only fragments of the original text remain in the Lorem Ipsum texts
+                used today. One may speculate that over the course of time certain. "</p>
+              <div class="testi-user">
+                <img src="https://shreethemes.in/bizcell/layouts/images/testi/04.jpg" alt="Fred Sink" loading="lazy" />
+                <div>
+                  <h5>Fred Sink</h5>
+                  <span>Businessman</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /.testi-slider -->
+      </div><!-- /.testi-slider-wrap -->
+
+      <!-- Controls -->
+      <div class="testi-controls">
+        <button class="testi-btn" id="testiPrev" aria-label="Previous testimonial">
+          <i class="ri-arrow-left-s-line"></i>
+        </button>
+        <div class="testi-dots">
+          <button class="testi-dot active" aria-label="Testimonial page 1"></button>
+          <button class="testi-dot" aria-label="Testimonial page 2"></button>
+        </div>
+        <button class="testi-btn" id="testiNext" aria-label="Next testimonial">
+          <i class="ri-arrow-right-s-line"></i>
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       MANAGEMENT TEAM SECTION
+       ========================================== -->
+  <section id="team" aria-label="Management Team">
+    <div class="container">
+      <div class="section-title reveal">
+        <span class="badge">Our Team</span>
+        <h2>Management Team</h2>
+        <p>We are so excited and proud of our business. It's really easy to create a landing page for your awesome
+          business.</p>
+      </div>
+
+      <div class="team-grid">
+
+        <div class="team-card reveal" id="team-steve">
+          <div class="team-img">
+            <img src="https://shreethemes.in/bizcell/layouts/images/team/1.jpg" alt="Steve Mathew" loading="lazy" />
+            <div class="team-overlay" aria-hidden="true">
+              <a href="#" aria-label="Steve Mathew on Facebook"><i class="ri-facebook-fill"></i></a>
+              <a href="#" aria-label="Steve Mathew on Twitter"><i class="ri-twitter-fill"></i></a>
+              <a href="#" aria-label="Steve Mathew on LinkedIn"><i class="ri-linkedin-fill"></i></a>
+            </div>
+          </div>
+          <div class="team-info">
+            <h5>Steve Mathew</h5>
+            <span>CEO &amp; Founder</span>
+          </div>
+        </div>
+
+        <div class="team-card reveal" id="team-jonny">
+          <div class="team-img">
+            <img src="https://shreethemes.in/bizcell/layouts/images/team/2.jpg" alt="Jonny Ray" loading="lazy" />
+            <div class="team-overlay" aria-hidden="true">
+              <a href="#" aria-label="Jonny Ray on Facebook"><i class="ri-facebook-fill"></i></a>
+              <a href="#" aria-label="Jonny Ray on Twitter"><i class="ri-twitter-fill"></i></a>
+              <a href="#" aria-label="Jonny Ray on LinkedIn"><i class="ri-linkedin-fill"></i></a>
+            </div>
+          </div>
+          <div class="team-info">
+            <h5>Jonny Ray</h5>
+            <span>Lead Developer</span>
+          </div>
+        </div>
+
+        <div class="team-card reveal" id="team-sushy">
+          <div class="team-img">
+            <img src="https://shreethemes.in/bizcell/layouts/images/team/3.jpg" alt="Sushy Depp" loading="lazy" />
+            <div class="team-overlay" aria-hidden="true">
+              <a href="#" aria-label="Sushy Depp on Facebook"><i class="ri-facebook-fill"></i></a>
+              <a href="#" aria-label="Sushy Depp on Twitter"><i class="ri-twitter-fill"></i></a>
+              <a href="#" aria-label="Sushy Depp on LinkedIn"><i class="ri-linkedin-fill"></i></a>
+            </div>
+          </div>
+          <div class="team-info">
+            <h5>Sushy Depp</h5>
+            <span>Creative Director</span>
+          </div>
+        </div>
+
+        <div class="team-card reveal" id="team-drany">
+          <div class="team-img">
+            <img src="https://shreethemes.in/bizcell/layouts/images/team/4.jpg" alt="Drany Perk" loading="lazy" />
+            <div class="team-overlay" aria-hidden="true">
+              <a href="#" aria-label="Drany Perk on Facebook"><i class="ri-facebook-fill"></i></a>
+              <a href="#" aria-label="Drany Perk on Twitter"><i class="ri-twitter-fill"></i></a>
+              <a href="#" aria-label="Drany Perk on LinkedIn"><i class="ri-linkedin-fill"></i></a>
+            </div>
+          </div>
+          <div class="team-info">
+            <h5>Drany Perk</h5>
+            <span>Marketing Head</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       BLOG SECTION
+       ========================================== -->
+  <section id="blog" aria-label="Latest Blog Posts">
+    <div class="container">
+      <div class="section-title reveal">
+        <span class="badge">Latest News</span>
+        <h2>From Our Blog</h2>
+        <p>We are so excited and proud of our business. It's really easy to create a landing page for your awesome
+          business.</p>
+      </div>
+
+      <div class="blog-grid">
+
+        <article class="blog-card reveal" id="blog-post-1">
+          <div class="blog-img">
+            <img src="https://shreethemes.in/bizcell/layouts/images/blog/01.jpg"
+              alt="Building Your Corporate Identity For Business" loading="lazy" />
+          </div>
+          <div class="blog-body">
+            <span class="blog-tag">Business</span>
+            <h4><a href="#">Building Your Corporate Identity For Business</a></h4>
+            <p>The most well-known dummy text is the 'Lorem Ipsum', in the 16th century.</p>
+            <div class="blog-meta">
+              <span><i class="ri-message-2-line"></i> 8 Comments</span>
+              <span><i class="ri-heart-line"></i> 400 Likes</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="blog-card reveal" id="blog-post-2">
+          <div class="blog-img">
+            <img src="https://shreethemes.in/bizcell/layouts/images/blog/02.jpg"
+              alt="Connect Yourself With Corporate Recruiters" loading="lazy" />
+          </div>
+          <div class="blog-body">
+            <span class="blog-tag">Finance</span>
+            <h4><a href="#">Connect Yourself With Corporate Recruiters</a></h4>
+            <p>The most well-known dummy text is the 'Lorem Ipsum', in the 16th century.</p>
+            <div class="blog-meta">
+              <span><i class="ri-message-2-line"></i> 6 Comments</span>
+              <span><i class="ri-heart-line"></i> 620 Likes</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="blog-card reveal" id="blog-post-3">
+          <div class="blog-img">
+            <img src="https://shreethemes.in/bizcell/layouts/images/blog/03.jpg"
+              alt="Information You Should Know For Business" loading="lazy" />
+          </div>
+          <div class="blog-body">
+            <span class="blog-tag">Investment</span>
+            <h4><a href="#">Information You Should Know For Business</a></h4>
+            <p>The most well-known dummy text is the 'Lorem Ipsum', in the 16th century.</p>
+            <div class="blog-meta">
+              <span><i class="ri-message-2-line"></i> 9 Comments</span>
+              <span><i class="ri-heart-line"></i> 923 Likes</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <!-- ==========================================
+       CONTACT FORM SECTION
+       ========================================== -->
+  <section id="contact" aria-label="Contact Us">
+    <div class="container">
+      <div class="section-title reveal">
+        <span class="badge">Get in Touch</span>
+        <h2>Contact Us</h2>
+        <p>Have questions or need a custom solution? Our experts are here to help you grow your business.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Info -->
+        <div class="contact-info reveal">
+          <div class="contact-item">
+            <div class="icon-box"><i class="ri-map-pin-2-line"></i></div>
+            <div class="info-text">
+              <h5>Location</h5>
+              <p>3/2/64 Mongus Street, London, UK</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icon-box"><i class="ri-mail-line"></i></div>
+            <div class="info-text">
+              <h5>Email</h5>
+              <p><a href="mailto:support@bizcell.com">support@bizcell.com</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icon-box"><i class="ri-phone-line"></i></div>
+            <div class="info-text">
+              <h5>Phone</h5>
+              <p><a href="tel:+1252154561">+(125) 215-4561</a></p>
+            </div>
+          </div>
+          
+          <div class="contact-social">
+            <h5>Follow Us</h5>
+            <div class="social-links-alt">
+              <a href="#" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
+              <a href="#" aria-label="Twitter"><i class="ri-twitter-x-line"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="contact-form-wrap reveal">
+          <form id="mainContactForm" class="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="name@example.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required>
+            </div>
+            <div class="form-group">
+              <label for="message">Your Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="How can we help you?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" id="submitForm">
+              Send Message <i class="ri-send-plane-fill"></i>
+            </button>
+            <div id="formResponse" class="form-response"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <footer id="footer" aria-label="Footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand -->
+        <div class="footer-brand reveal">
+          <img class="logo" src="https://shreethemes.in/bizcell/layouts/images/logo-light.png" alt="BizCell Logo" />
+          <p>Using this template you can make beautiful landing pages without any major hardwork. Built with love for
+            great businesses.</p>
+          <div class="social-links">
+            <a href="#" aria-label="BizCell on Facebook"><i class="ri-facebook-fill"></i></a>
+            <a href="#" aria-label="BizCell on Twitter/X"><i class="ri-twitter-x-line"></i></a>
+            <a href="#" aria-label="BizCell on LinkedIn"><i class="ri-linkedin-fill"></i></a>
+            <a href="#" aria-label="BizCell on Instagram"><i class="ri-instagram-line"></i></a>
+            <a href="#" aria-label="BizCell on YouTube"><i class="ri-youtube-fill"></i></a>
+          </div>
+        </div>
+
+        <!-- Company Links -->
+        <div class="footer-col reveal">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Features</a></li>
+          </ul>
+        </div>
+
+        <!-- Useful Links -->
+        <div class="footer-col reveal">
+          <h5>Useful Links</h5>
+          <ul>
+            <li><a href="#">Privacy Protection</a></li>
+            <li><a href="#">Safe Payments</a></li>
+            <li><a href="#">Terms of Services</a></li>
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-col reveal" id="footer-contact">
+          <h5>BizCell Store</h5>
+          <div class="footer-contact-item">
+            <i class="ri-map-pin-2-line"></i>
+            <span>3/2/64 Mongus Street, UK</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="ri-mail-line"></i>
+            <span><a href="mailto:name@domain.com" style="color:rgba(255,255,255,.55);">name@domain.com</a></span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="ri-phone-line"></i>
+            <span><a href="tel:+1252154561" style="color:rgba(255,255,255,.55);">+(125) 215-4561</a></span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="ri-global-line"></i>
+            <span>www.yourdomain.com</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="ri-twitter-x-line"></i>
+            <span>@yourname_tweet</span>
+          </div>
+        </div>
+
+      </div><!-- /.footer-grid -->
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> BizCell. Design with ❤ by <a href="https://rahatullahdev.vercel.app "
+            target="_blank" rel="noopener">Rahat Ullah</a>.</p>
+        <div class="footer-payments" aria-label="Accepted payment methods">
+          <img src="https://shreethemes.in/bizcell/layouts/images/footer/american-ex.png" alt="American Express" />
+          <img src="https://shreethemes.in/bizcell/layouts/images/footer/discover.png" alt="Discover" />
+          <img src="https://shreethemes.in/bizcell/layouts/images/footer/master-card.png" alt="Master Card" />
+          <img src="https://shreethemes.in/bizcell/layouts/images/footer/paypal.png" alt="PayPal" />
+          <img src="https://shreethemes.in/bizcell/layouts/images/footer/visa.png" alt="Visa" />
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- ==========================================
+       BACK TO TOP BUTTON
+       ========================================== -->
+  <button id="backToTop" aria-label="Back to top" style="
+      position:fixed; bottom:28px; right:28px; z-index:999;
+      width:44px; height:44px; border-radius:50%;
+      background:var(--primary); color:#fff;
+      display:flex; align-items:center; justify-content:center;
+      font-size:1.2rem; box-shadow:0 4px 16px rgba(47,85,212,.4);
+      opacity:0; pointer-events:none;
+      transition: opacity .3s ease, transform .3s ease;
+      border:none; cursor:pointer;
+    ">
+    <i class="ri-arrow-up-line"></i>
+  </button>
+
+
+  <!-- ==========================================
+       SCRIPTS
+       ========================================== -->
+  <script>
+    /* Year in footer */
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    /* Back to top */
+    const backToTop = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 400) {
+        backToTop.style.opacity = '1';
+        backToTop.style.pointerEvents = 'all';
+        backToTop.style.transform = 'translateY(0)';
+      } else {
+        backToTop.style.opacity = '0';
+        backToTop.style.pointerEvents = 'none';
+        backToTop.style.transform = 'translateY(10px)';
+      }
+    }, { passive: true });
+    backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  </script>
+  <script src="js/main.js"></script>
+
+</body>
+
+</html>
